@@ -1,0 +1,17 @@
+<svg width="320" height="120" viewBox="0 0 320 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shifa">
+  <defs>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E7B488"/>
+      <stop offset="0.45" stop-color="#C77F4A"/>
+      <stop offset="1" stop-color="#9A5A2E"/>
+    </linearGradient>
+  </defs>
+  <!-- Magnolia-bloom mark: three petals rising from a single loop -->
+  <g transform="translate(60,38)" fill="none" stroke="url(#copper)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 44 C -16 26 -16 2 0 -10 C 16 2 16 26 0 44 Z"/>
+    <path d="M0 30 C -30 18 -34 -8 -20 -22 C -4 -14 0 8 0 30 Z"/>
+    <path d="M0 30 C 30 18 34 -8 20 -22 C 4 -14 0 8 0 30 Z"/>
+    <circle cx="0" cy="40" r="3.2" fill="url(#copper)" stroke="none"/>
+  </g>
+  <text x="118" y="74" font-family="'Cormorant Garamond', serif" font-size="58" font-weight="600" letter-spacing="6" fill="url(#copper)">SHIFA</text>
+</svg>
